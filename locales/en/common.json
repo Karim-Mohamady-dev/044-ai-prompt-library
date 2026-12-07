@@ -1,1 +1,258 @@
-{"addPrompt":"Add prompt","allCategories":"All categories","appName":"Promptbox","appTagline":"Your prompts, organised and ready to use","arabic":"العربية","cancel":"Cancel","category":"Category","categoryAnalysis":"Analysis","categoryCoding":"Coding","categoryImages":"Images","categoryMarketing":"Marketing","categoryOther":"Other","categoryWriting":"Writing","close":"Close","copied":"Copied to clipboard","copy":"Copy","create":"Create","delete":"Delete","deleteConfirm":"Delete this prompt?","demoLabel":"Demo data","demoNote":"Sample prompts are included so you can try the library. Edit or delete them, or add your own.","description":"Description","descriptionPlaceholder":"What is this prompt for","edit":"Edit","editPrompt":"Edit prompt","emptyBody":"Add your first prompt and it will show up here.","emptySearchBody":"Try a different word, or clear the filters.","emptySearchTitle":"No prompts match this search","emptyTitle":"No prompts here yet","english":"English","favorites":"Favorites","favoritesOnly":"Favorites only","footerNote":"Your prompts stay in this browser only.","language":"Language","menu":"Menu","newPrompt":"New prompt","privacy":"Privacy","privacyText":"Promptbox stores your prompts only in your browser local storage. Nothing is sent to a server.","promptText":"Prompt text","promptTextPlaceholder":"Write the full prompt here","save":"Save","saved":"Saved","searchPlaceholder":"Search prompts","share":"Share","shared":"Prompt copied for sharing","skipToContent":"Skip to content","sortLabel":"Sort by","sortNewest":"Newest","sortOldest":"Oldest","sortTitle":"Title","terms":"Terms","termsText":"Prompts you save belong to you. Review any prompt before using it with an external service.","title":"Title","titlePlaceholder":"Prompt title","titleRequired":"Add a title and prompt text before saving.","useCount":"uses"}
+{
+  "meta": {
+    "title": "Promptstore | 1,200 prompts that actually work",
+    "description": "A searchable library of tested prompts for writing, coding, research and design, each with the model it was tested on and what it does badly."
+  },
+  "brand": "Promptstore",
+  "nav": {
+    "skip": "Skip to content",
+    "library": "Library",
+    "collections": "Collections",
+    "pricing": "Pricing",
+    "search": "Search prompts",
+    "language": "Language"
+  },
+  "hero": {
+    "kicker": "1,214 prompts · 9 models tested",
+    "title1": "Prompts that",
+    "title2": "survive contact",
+    "title3": "with a model.",
+    "lead": "Every prompt here was run against the model it claims to work on, with the output saved. If it needs a specific version, a temperature or a follow-up turn, the card says so before you copy it.",
+    "cta": "Open the library",
+    "secondary": "How prompts are tested",
+    "note": "Free to browse. No account for the first 40."
+  },
+  "search": {
+    "placeholder": "Search: rewrite an email, unit tests, interview questions…",
+    "filters": [
+      "All",
+      "Writing",
+      "Code",
+      "Research",
+      "Design"
+    ],
+    "label": "Results",
+    "count": "3 of 1,214",
+    "copy": "Copy",
+    "copied": "Copied",
+    "cards": [
+      {
+        "cat": "Writing",
+        "title": "Turn bullet points into a paragraph",
+        "meta": "Tested on GPT-5 · Claude · 2 turns",
+        "text": "Rewrite the notes below as one paragraph of at most 90 words. Keep every fact. Do not add adjectives the notes do not support. Notes: …"
+      },
+      {
+        "cat": "Code",
+        "title": "Write the tests before the function",
+        "meta": "Tested on Claude · temperature 0.2",
+        "text": "Given the function signature below, write failing unit tests first, one per behaviour, using the existing test style in this file. Do not write the implementation. Signature: …"
+      },
+      {
+        "cat": "Research",
+        "title": "Find what a source does not say",
+        "meta": "Tested on GPT-5 · Gemini",
+        "text": "Read the document below and list the three questions it raises but does not answer, with the section where each gap appears. Quote at most six words per gap. Document: …"
+      }
+    ],
+    "empty": "No prompt matches. Try a shorter phrase."
+  },
+  "stats": [
+    {
+      "v": "1,214",
+      "k": "prompts, each with a saved run"
+    },
+    {
+      "v": "9",
+      "k": "models, versions noted"
+    },
+    {
+      "v": "312",
+      "k": "flagged as unreliable somewhere"
+    },
+    {
+      "v": "0",
+      "k": "affiliate links in results"
+    }
+  ],
+  "cats": {
+    "label": "Browse by job",
+    "items": [
+      {
+        "name": "Writing and editing",
+        "n": "318 prompts",
+        "desc": "Rewrites, cuts, tone changes, translation with the meaning kept."
+      },
+      {
+        "name": "Code and review",
+        "n": "274 prompts",
+        "desc": "Tests first, refactors, migrations, reading an unfamiliar repository."
+      },
+      {
+        "name": "Research and reading",
+        "n": "206 prompts",
+        "desc": "Summarise without losing the caveat, compare sources, find the gap."
+      },
+      {
+        "name": "Design and copy",
+        "n": "163 prompts",
+        "desc": "Naming, microcopy, empty states, alt text that is actually useful."
+      },
+      {
+        "name": "Data and sheets",
+        "n": "141 prompts",
+        "desc": "Formulas explained, cleaning rules, a chart that says one thing."
+      },
+      {
+        "name": "Teaching and study",
+        "n": "112 prompts",
+        "desc": "Explain at three levels, make the exam question, mark my answer."
+      }
+    ],
+    "title": "Six jobs, one library."
+  },
+  "why": {
+    "label": "Why this library",
+    "title": "Most prompt lists are screenshots of someone's chat.",
+    "body": "This one keeps the run: the model, the version, the temperature, the output, and a note on where it fell apart. A prompt that works on one model and quietly fails on another is labelled, not deleted.",
+    "points": [
+      {
+        "name": "Tested, with the output saved",
+        "desc": "Every card links to the run that produced it, so you can see the shape of the answer before you use it."
+      },
+      {
+        "name": "Failure notes",
+        "desc": "One in four prompts carries a line about where it breaks: too long an input, a date it gets wrong, a language it drifts in."
+      },
+      {
+        "name": "Model differences marked",
+        "desc": "Where two models need different wording, both versions are on the card instead of one averaged compromise."
+      },
+      {
+        "name": "No prompt theatre",
+        "desc": "No 'you are a world-class expert' preambles. The instructions are the ones that changed the output."
+      }
+    ]
+  },
+  "collections": {
+    "label": "Collections",
+    "title": "Sets people keep open.",
+    "items": [
+      {
+        "name": "The Monday inbox",
+        "n": "14 prompts",
+        "desc": "Triage, reply, decline, and the follow-up you keep postponing."
+      },
+      {
+        "name": "Reading a contract",
+        "n": "9 prompts",
+        "desc": "Obligations, dates, what is missing, and the questions to send back."
+      },
+      {
+        "name": "Ship a side project",
+        "n": "22 prompts",
+        "desc": "Naming, landing copy, tests, and the changelog nobody writes."
+      },
+      {
+        "name": "Teaching with AI",
+        "n": "17 prompts",
+        "desc": "Lesson plans, three reading levels, and marking without flattening a class."
+      }
+    ]
+  },
+  "pricing": {
+    "label": "Pricing",
+    "title": "Free to read. Pay for the working set.",
+    "plans": [
+      {
+        "name": "Browse",
+        "price": "0",
+        "unit": "forever",
+        "desc": "The first forty prompts in each category.",
+        "features": [
+          "Search and filters",
+          "Saved runs visible",
+          "Copy to clipboard"
+        ],
+        "cta": "Start browsing",
+        "featured": false
+      },
+      {
+        "name": "Library",
+        "price": "260",
+        "unit": "EGP / month",
+        "desc": "The whole thing, updated weekly.",
+        "features": [
+          "All 1,214 prompts",
+          "New prompts each week",
+          "Your own private notes",
+          "Collections export"
+        ],
+        "cta": "Open the library",
+        "featured": true
+      },
+      {
+        "name": "Team",
+        "price": "900",
+        "unit": "EGP / month",
+        "desc": "For a team with one shared standard.",
+        "features": [
+          "Five seats",
+          "Shared private prompts",
+          "Review before publish",
+          "Arabic and English"
+        ],
+        "cta": "Talk to us",
+        "featured": false
+      }
+    ],
+    "featured": "Most chosen"
+  },
+  "quote": {
+    "quote": "The failure notes are the useful part. I stopped copying prompts that looked clever and started using four that hold up on the model I actually have.",
+    "name": "Tarek M.",
+    "role": "Backend developer, Alexandria"
+  },
+  "cta": {
+    "title": "Copy one prompt and see if it holds.",
+    "body": "Start with the three in the search box above. If they work on your model, the rest of the library probably will too.",
+    "button": "Open the library",
+    "secondary": "Read the testing notes"
+  },
+  "footer": {
+    "tag": "A tested prompt library, with the failures left in.",
+    "product": "Product",
+    "legal": "Legal",
+    "about": "About",
+    "method": "How we test",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "rights": "© 2026 Promptstore. All rights reserved.",
+    "note": "A demonstration site. Promptstore is not a real product; the prompts, models, prices and review are invented."
+  },
+  "cookie": {
+    "text": "One preference is stored on your device: the language you chose.",
+    "accept": "Got it",
+    "more": "Privacy"
+  },
+  "legal": {
+    "close": "Close",
+    "privacy": {
+      "title": "Privacy",
+      "body": [
+        "This is a demonstration website. Nothing is searched for real and no prompt is stored.",
+        "Your browser stores two values: the chosen language and whether you dismissed the notice at the bottom of the page.",
+        "No analytics or advertising scripts are loaded. The only external request is to Google Fonts.",
+        "A real version would keep your private notes private to your account."
+      ]
+    },
+    "terms": {
+      "title": "Terms",
+      "body": [
+        "The product, the prompts, the model names, the prices and the review are invented for demonstration.",
+        "Nothing here is an offer of service or a chargeable price.",
+        "The layout and code may be reused for demonstration."
+      ]
+    }
+  }
+}
